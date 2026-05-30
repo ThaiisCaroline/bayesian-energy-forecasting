@@ -1,4 +1,4 @@
-# Bayesian Energy Forecasting — Anti-Hallucination Framework
+# Bayesian Energy Forecasting - Anti-Hallucination Framework
 
 > **Probabilistic electricity consumption forecasting with calibrated credibility intervals and the Anti-Hallucination Index (AHI)**  
 > Submitted to SEMISH 2026 — 53rd Seminário Integrado de Software e Hardware, CSBC, Gramado/RS
